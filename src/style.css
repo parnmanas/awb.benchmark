@@ -1,0 +1,103 @@
+:root {
+  color: #eef4ed;
+  background: #0c1110;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+.scene-shell {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #0c1110;
+}
+
+.scene-shell canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.hud {
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  width: min(360px, calc(100vw - 32px));
+  padding: 14px 16px;
+  border: 1px solid rgba(238, 244, 237, 0.18);
+  border-radius: 8px;
+  background: rgba(9, 14, 13, 0.74);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.22);
+}
+
+.hud h1 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+.hud-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.metric {
+  min-height: 54px;
+  padding: 8px;
+  border: 1px solid rgba(238, 244, 237, 0.12);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.metric span {
+  display: block;
+  color: rgba(238, 244, 237, 0.66);
+  font-size: 11px;
+  line-height: 1.2;
+}
+
+.metric strong {
+  display: block;
+  margin-top: 3px;
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+.hint {
+  margin: 12px 0 0;
+  color: rgba(238, 244, 237, 0.72);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+@media (max-width: 640px) {
+  .hud {
+    left: 10px;
+    top: 10px;
+    width: calc(100vw - 20px);
+    padding: 12px;
+  }
+
+  .hud-grid {
+    grid-template-columns: 1fr;
+  }
+}
