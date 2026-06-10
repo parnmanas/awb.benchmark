@@ -28,6 +28,11 @@ body,
   background: #0c1110;
 }
 
+.scene-shell > #scene-root {
+  position: absolute;
+  inset: 0;
+}
+
 .scene-shell canvas {
   display: block;
   width: 100%;
